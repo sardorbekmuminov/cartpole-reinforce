@@ -1,0 +1,5 @@
+torch
+gymnasium[classic-control]==1.2.2
+numpy
+matplotlib
+pillow
